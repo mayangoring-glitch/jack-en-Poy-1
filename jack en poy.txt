@@ -1,0 +1,40 @@
+﻿#include <iostream>
+using namespace std;
+int main() {
+    char p1, p2;
+    cout << "Player 1 (R, P, S): ";
+    cin >> p1;
+    cout << "Player 2 (R, P, S): ";
+    cin >> p2;
+    p1 = toupper(p1);
+    p2 = toupper(p2);
+    if ((p1 != 'R' && p1 != 'P' && p1 != 'S') ||
+        (p2 != 'R' && p2 != 'P' && p2 != 'S')) {
+        cout << "\nInvalid input!" << endl;
+        return 0;
+    }
+    if (p1 == p2) {
+      cout << "\nIt's a Draw!" << endl;
+        return 0;
+    }
+    if (p1 == 'P' && p2 == 'R') {
+        cout << "\nPlayer 1 wins!" << endl;
+        cout << "Paper covers Rock." << endl;
+    } else if (p1 == 'R' && p2 == 'P') {
+        cout << "\nPlayer 2 wins!" << endl;
+        cout << "Paper covers Rock." << endl;
+    } else if (p1 == 'S' && p2 == 'P') {
+        cout << "\nPlayer 1 wins!" << endl;
+        cout << "Scissors cut Paper." << endl;
+    } else if (p1 == 'P' && p2 == 'S') {
+        cout << "\nPlayer 2 wins!" << endl;
+        cout << "Scissors cut Paper." << endl;
+    } else if (p1 == 'R' && p2 == 'S') {
+        cout << "\nPlayer 1 wins!" << endl;
+        cout << "Rock breaks Scissors." << endl;
+    } else if (p1 == 'S' && p2 == 'R') {
+        cout << "\nPlayer 2 wins!" << endl;
+        cout << "Rock breaks Scissors." << endl;
+    }
+    return 0;
+}
